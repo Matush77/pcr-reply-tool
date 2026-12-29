@@ -1,0 +1,14 @@
+{
+  "type": "client",
+  "client_id": "100200",
+  "name": "Jana Ukázková",
+  "born": "1991-05-04",
+  "phone": "000 000 001",
+  "email": "jana@example.com",
+  "loan": {
+    "number": "700100",
+    "signed": "2026-01-15",
+    "limit": "30000.00",
+    "balance": "28350.50"
+  }
+}
