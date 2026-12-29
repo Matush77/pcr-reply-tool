@@ -8,7 +8,7 @@ Nothing to install. It opens in any browser on Windows, Mac, Linux or a phone, a
 
 ![The window with a request that was read and both exports loaded](docs/window.png)
 
-> **This is a demo.** The letter, optional sections, agencies, company and all data are made up.
+> **Portfolio version.** I adapted this tool only to show my work: the letter, optional sections, agencies, company and all data are made up. It does not show any company's real process.
 
 ## What it does
 
