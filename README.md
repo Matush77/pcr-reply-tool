@@ -2,9 +2,9 @@
 
 A desktop tool that helps a loan company answer requests from the police (PČR) and courts. It reads the request PDF, fills the form, and creates the reply as an editable document in the client's folder.
 
-### ▶ [Try it in your browser](https://matush77.github.io/pcr-reply-tool/)
+**The problem:** the police ask a loan company about a person, and every request needs a formal reply. By hand, that means copying from the request and from the company's system, and one mix-up sends out someone else's data.
 
-Nothing to install. It opens in any browser on Windows, Mac, Linux or a phone, and leads you from the request to the finished reply. English and Czech.
+**The solution:** the tool fills in the form from the request, takes the client's data from an export, refuses data of a different person, and writes the letter.
 
 ![The window with a request that was read and both exports loaded](docs/window.png)
 
@@ -52,8 +52,6 @@ To see a check at work, change the client's name in the window and create the re
 | [`odt.py`](pcr_app/odt.py) | fills the template |
 | [`automation.py`](pcr_app/automation.py) | imports, folders and attachments |
 | [`gui.py`](pcr_app/gui.py), [`widgets.py`](pcr_app/widgets.py) | the window |
-
-The browser demo is in [`docs/`](docs). It repeats the rules in JavaScript, and [a test](tests/test_web_demo.py) compares its results with the Python code.
 
 ## Design decisions
 
